@@ -34,7 +34,7 @@ echo -e "1) \e[1;33mQwen 2.5 (7B Instruct)\e[0m    -> [Best for Coding/Logic | O
 echo -e "2) \e[1;33mMistral (7B Instruct)\e[0m    -> [Best for General Business | Highly Stable]"
 echo -e "3) \e[1;33mGemma 3 (4B IT)\e[0m          -> [Ultra-Fast Lightweight | Low VRAM Footprint]"
 echo "-------------------------------------------------------------------------"
-read -p "Enter choice [1-3] (Default option is 2): " MODEL_CHOICE
+read -p "Enter choice [1-3] (Default option is 2): " MODEL_CHOICE < /dev/tty
 
 # Fallback/Default Logic to avoid configuration crashes
 case $MODEL_CHOICE in
